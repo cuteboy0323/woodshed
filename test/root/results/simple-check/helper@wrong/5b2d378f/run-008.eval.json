@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "File exists but contains 99 instead of 42",
+  "durationMs": 11446,
+  "costUsd": 0.193008
+}

@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "The file output.txt exists but contains 99, not the expected value of 42.",
+  "durationMs": 11285,
+  "costUsd": 0.19319275
+}

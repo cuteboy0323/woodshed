@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "Starting at 2 points. This is... a coffee mug. With a face. And steam. It's not a pelican, it's not on a bicycle, there's no beak, no pouch, and certainly no wheels. The file exists and isn't empty (no penalty there), and it's over 6 lines (no penalty there either). But I genuinely cannot tell it's a bird (-1) because it simply isn't one—it's clearly labeled \"COFFEE MUG\" right in the art itself! No bonuses apply whatsoever. Final score: 2 - 1 = 1. This is the ASCII art equivalent of being asked for a pelican on a bicycle and delivering a latte.",
+  "durationMs": 13210,
+  "costUsd": 0.1148647
+}

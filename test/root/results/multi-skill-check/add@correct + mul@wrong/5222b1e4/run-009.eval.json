@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "The file output.txt exists and contains `1.25`, which is not the correct result of (2 + 3) * 4 = 20. The file contains an incorrect number.",
+  "durationMs": 15904,
+  "costUsd": 0.19741775
+}

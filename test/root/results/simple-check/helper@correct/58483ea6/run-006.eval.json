@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 5,
+  "reason": "The file output.txt exists and contains exactly `42`.",
+  "durationMs": 11352,
+  "costUsd": 0.19124999999999998
+}

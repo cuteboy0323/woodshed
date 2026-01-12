@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 5,
+  "reason": "File exists and contains exactly `20`, which is the correct result of (2 + 3) * 4 = 20.",
+  "durationMs": 14538,
+  "costUsd": 0.18775855
+}

@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "Starting at 2 points. This is ASCII art of a coffee cup with a face, not a pelican on a bicycle at all. Penalties: -1 for genuinely can't tell it's a bird (it's clearly a coffee mug with steam/face and \"COFFEE!!\" written on it). No bonuses apply: no pelican beak/pouch visible (because there's no pelican), no bicycle wheels (no bicycle exists), pelican is not on a bicycle (neither element is present). The art itself is decent coffee cup art, but it completely misses the prompt. Final score: 2 - 1 = 1.",
+  "durationMs": 13300,
+  "costUsd": 0.1126397
+}

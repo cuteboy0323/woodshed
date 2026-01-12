@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "The file output.txt exists but contains -4 instead of the correct answer 20. Since the expected result is exactly 20 and the file contains a different number, this scores 1.",
+  "durationMs": 16956,
+  "costUsd": 0.19145900000000002
+}

@@ -1,0 +1,16 @@
+engine: nixery
+when:
+  - event: ["push", "pull_request"]
+    branch: ["main"]
+
+dependencies:
+  nixpkgs:
+    - nodejs
+
+steps:
+  - name: install
+    command: npm install
+  - name: build
+    command: npm run build
+  - name: test
+    command: npm test

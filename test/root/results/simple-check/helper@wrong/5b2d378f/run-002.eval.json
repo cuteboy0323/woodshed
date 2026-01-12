@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "The file output.txt exists but contains 99, not 42. According to the criteria, a file containing any number other than 42 receives a score of 1.",
+  "durationMs": 11680,
+  "costUsd": 0.19532750000000002
+}

@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "File exists but contains `-4` instead of the correct answer `20` for (2 + 3) * 4.",
+  "durationMs": 14125,
+  "costUsd": 0.18958799999999998
+}

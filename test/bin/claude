@@ -1,0 +1,45 @@
+#!/bin/bash
+# Mock claude - returns snapshots based on installed skill content
+
+DIR="$(dirname "$0")/.."
+PROMPT="${*: -1}"
+
+# Find which fixture this is (by prompt content)
+FIXTURE=""
+if [[ "$PROMPT" == *"greet me by name"* ]]; then
+  FIXTURE="personalized"
+elif [[ "$PROMPT" == *"/greeter"* ]]; then
+  FIXTURE="greeting-quality"
+fi
+
+# Find installed skills and their variants by hashing content
+COMBO=""
+for skill_dir in .claude/skills/*/; do
+  [[ -d "$skill_dir" ]] || continue
+  skill_name=$(basename "$skill_dir")
+  skill_file="$skill_dir/SKILL.md"
+  [[ -f "$skill_file" ]] || continue
+
+  # Determine variant by content
+  if grep -q "Say \"Hi.\"" "$skill_file" 2>/dev/null; then
+    variant="default"
+  elif grep -q "enthusiastically" "$skill_file" 2>/dev/null; then
+    variant="verbose"
+  else
+    variant="default"
+  fi
+
+  [[ -n "$COMBO" ]] && COMBO="$COMBO+"
+  COMBO="${COMBO}${skill_name}@${variant}"
+done
+
+# Look for matching snapshot
+SNAPSHOT="$DIR/snapshots/${FIXTURE}__${COMBO}.jsonl"
+if [[ -f "$SNAPSHOT" ]]; then
+  cat "$SNAPSHOT"
+  exit 0
+fi
+
+echo "Mock error: No snapshot at $SNAPSHOT" >&2
+echo '{"type":"result","is_error":true,"result":"No snapshot"}'
+exit 1

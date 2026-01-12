@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "score": 1,
+  "reason": "File exists but contains `-0.25` instead of the correct answer `20`. The expected calculation is (2 + 3) * 4 = 20.",
+  "durationMs": 15802,
+  "costUsd": 0.19207395
+}
